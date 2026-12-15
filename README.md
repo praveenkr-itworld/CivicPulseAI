@@ -23,7 +23,7 @@ source .venv/bin/activate
 pip install -r requirements.txt
 python app.py
 ```
-Open **http://127.0.0.1:5000**.
+
 
 ## Location and map notes
 - Click **Capture my location** on the report form and allow browser location access. Localhost is treated as a secure context by modern browsers.
